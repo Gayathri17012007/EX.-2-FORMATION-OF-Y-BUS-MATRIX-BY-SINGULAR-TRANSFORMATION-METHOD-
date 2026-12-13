@@ -62,4 +62,13 @@ a'
 a'*y*a
 ```
 # OUTPUT:
+<img width="1460" height="783" alt="Screenshot 2026-11-26 084243" src="https://github.com/user-attachments/assets/61aabcb2-d9a0-4545-bcd4-c3f5103a5089" />
+<img width="1447" height="782" alt="Screenshot 2026-11-26 084306" src="https://github.com/user-attachments/assets/fd47eb6c-4457-41bd-8fd8-7ddaed5e9a4f" />
+
+
 # RESULT:
+Thus, the bus admittance matrix (Y-Bus) is successfully formed using the Singular Transformation Method in MATLAB.
+
+The Y-Bus matrix is obtained using the equation: [ \boxed{Y_{bus}=A^T Y_{primitive} A} ] Hence, the required Y-Bus matrix is obtained successfully.
+
+
